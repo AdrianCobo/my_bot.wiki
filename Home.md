@@ -268,9 +268,8 @@ Puedes ver un video de demostración aqui: [(Youtube)](https://www.youtube.com/s
 
 # Dificultades encontradas:
 - Actualización de paquetes de Ros.
-- Descubrimiento de nodos de Ros en diferentes maquinas por wifi.
+- Descubrimiento de nodos de Ros en diferentes maquinas por wifi ([analisis](https://github.com/AdrianCobo/my_bot/blob/main/analisis_wifi_ros2.pdf)).
 - Impresión 3D.
-- Falta de documentación de la medida de los taladros de varios de los componentes (Camara, etc).
 - Paralelo de las ruedas.
 - Precisión y exactitud de los encoders.
 
